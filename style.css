@@ -1,0 +1,74 @@
+/* Default Light Mode */
+body {
+    background: #f4f4f4;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.5s ease;
+}
+
+.container {
+    text-align: center;
+}
+
+.clock-container {
+    padding: 20px 40px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.clock {
+    font-size: 50px;
+    animation: glow 1.5s infinite alternate;
+}
+
+.date {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .clock-container {
+    background: #292929;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+/* Button Style */
+#mode-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 15px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#mode-toggle:hover {
+    transform: scale(1.05);
+}
+
+/* Glow Animation */
+@keyframes glow {
+    from { text-shadow: 0 0 10px #007bff; }
+    to { text-shadow: 0 0 20px #0051a3; }
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
